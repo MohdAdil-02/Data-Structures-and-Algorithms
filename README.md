@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0046-permutations](https://github.com/MohdAdil-02/Data-Structures-and-Algorithms/tree/master/0046-permutations) |
 | [0054-spiral-matrix](https://github.com/MohdAdil-02/Data-Structures-and-Algorithms/tree/master/0054-spiral-matrix) |
 | [0078-subsets](https://github.com/MohdAdil-02/Data-Structures-and-Algorithms/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/MohdAdil-02/Data-Structures-and-Algorithms/tree/master/0090-subsets-ii) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0046-permutations](https://github.com/MohdAdil-02/Data-Structures-and-Algorithms/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/MohdAdil-02/Data-Structures-and-Algorithms/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/MohdAdil-02/Data-Structures-and-Algorithms/tree/master/0090-subsets-ii) |
 <!---LeetCode Topics End-->
